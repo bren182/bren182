@@ -34,7 +34,7 @@ I'm a passionate software developer who enjoys building robust, scalable solutio
 
 | Project | Description | Link |
 | --- | --- | --- |
-| **Portfol.io** | My developer portfolio and online home | [Visit](https://mylgs.co.za) |
+| **Portfolio** | My developer portfolio and online home | [Visit](https://mylgs.co.za) |
 | **Papier** | My featured project | [Explore](https://papier.mylgs.co.za) |
 
 ## GitHub Stats
